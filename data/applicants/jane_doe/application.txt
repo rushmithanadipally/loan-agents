@@ -1,0 +1,9 @@
+Applicant: Jane Doe
+Stated monthly gross income: 6000
+Loan amount: 15000
+Term months: 48
+Annual interest rate percent: 9
+Monthly debt payments: 600
+Credit score: 710
+Purpose: Debt consolidation
+Signed: yes

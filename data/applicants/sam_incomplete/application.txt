@@ -1,0 +1,9 @@
+Applicant: Sam Lee
+Stated monthly gross income: 4500
+Loan amount: 8000
+Term months: 36
+Annual interest rate percent: 10
+Monthly debt payments: 300
+Credit score: 690
+Purpose: Car repair
+Signed: yes

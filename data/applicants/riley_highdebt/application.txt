@@ -1,0 +1,9 @@
+Applicant: Riley Chen
+Stated monthly gross income: 4000
+Loan amount: 20000
+Term months: 36
+Annual interest rate percent: 12
+Monthly debt payments: 1400
+Credit score: 640
+Purpose: Home improvement
+Signed: yes

@@ -1,0 +1,6 @@
+Employer: Brightline Logistics
+Employee: Jane Doe
+Pay period: 2026-11-01 to 2026-11-15
+Gross pay this period: 3000
+Pay frequency: semi-monthly
+Monthly gross income: 6000
